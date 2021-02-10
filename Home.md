@@ -6,7 +6,7 @@
 ![](https://raw.githubusercontent.com/SergeyLossev/gtm_expander/main/GTM_expander.png)
 
 ## Как пользоваться
-1. Добавить в закладки браузера, вставив js-код из файла gtm_expander.js вместо адреса страницы
+1. Добавить в закладки браузера, вставив js-код из файла [gtm_expander.js](https://github.com/SergeyLossev/gtm_expander/blob/main/gtm_expander.js) вместо адреса страницы
 2. Открыть в GTM раздел Теги
 3. Запустить скрипт, кликнув по закладке или выполнив скрипт в консоли браузера
 4. Дождаться окончания загрузки
